@@ -1,0 +1,15 @@
+
+ErrorDocument 404 http://localhost/gesi-site/error404.php
+
+RewriteEngine On
+
+# Supprimer l'extension .php des URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# Rediriger les fichiers sans extension .php vers le script rooter.php avec le paramètre 'page'
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ rooter.php?page=$1 [L,QSA]

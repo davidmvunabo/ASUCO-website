@@ -1,0 +1,291 @@
+
+/* ============================================================================ */
+:root{
+    --bgcolor:#5ca543;
+    --hovercolor:#4bac31;
+    --princ:#3b533f;
+    --red:#bc382e;
+}
+.nav, footer .boites2{
+    max-width: 70%;
+}
+.boitesP{
+    position: relative;
+    padding-top: 90px;
+    max-width: 70%;
+    margin: 0 auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+.boitesP .top h1{
+    font-size: 19px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.boitesP .top .cont{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.boitesP .top .cont .badge{
+    color:var(--red) ;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    background: #ddffe6;
+    width: fit-content;
+    border-radius: 10px;
+}
+.boitesP .top .cont .badge1{
+    background: #d6c4a3;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    color: var(--princ);
+    width: fit-content;
+    border-radius: 10px;
+}
+.boitesP .bottom img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+    /* box-shadow: 0 0 10px #858585; */
+}
+
+/* ======================================= */
+#SecParagraphe{
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    max-width:  70%;
+    margin: 0 auto;
+    z-index: 0;
+}
+#SecParagraphe .paragraphe{
+    padding: 20px;
+    font-size: 17px;
+    color: #333;
+    text-align: justify;
+}
+#SecParagraphe .paragraphe h3{
+    color: #000;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+body .h2{
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    font-size: 20px;
+    color: #333;
+    font-weight: 500;
+    padding-left: 40px;
+    padding-top: 30px;
+    /* background-color: #f8f7f7; */
+}
+#realisation{
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #f8f7f7; */
+    min-height: auto;
+    max-width: 70%;
+    margin: 0 auto;  
+
+}
+#realisation .card-list .card-item{
+list-style: none;
+}
+#realisation .card-list .card-item .card-link{
+user-select: none;
+display: block;
+background: #fff;
+padding: 18px;
+border-radius: 12px;
+text-decoration: none;
+box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+border: 2px solid transparent;
+transition: 0.2s ease;
+}
+#realisation .card-list .card-item .card-link:hover{
+border-color: var(--hovercolor);
+}
+#realisation .card-list .card-link .card-image{
+width: 100%;
+aspect-ratio: 16 / 9;
+object-fit: cover;
+border-radius: 10px;
+}
+#realisation .card-wrapper{
+max-width:100%;
+margin: 20px;
+padding: 30px 0px;
+overflow: hidden;
+}
+#realisation .card-list .card-link .badge{
+color:var(--hovercolor);
+padding: 8px 16px;
+font-size: 0.95rem;
+font-weight: 500;
+margin: 16px 0 18px;
+/* background: #DDE4FF; */
+width: fit-content;
+border-radius: 50px;
+}
+#realisation .card-list .card-link .card-title{
+font-size: 1.19rem;
+color: #000;
+font-weight: 600;
+}
+#realisation .card-list .card-link .card-button{
+height: 35px;
+width: 35px;
+color: var(--bgcolor);
+font-size: 19px;
+border-radius: 50%;
+margin: 30px 0 5px;
+border: 2px solid var(--hovercolor);
+background: none;
+cursor: pointer;
+transform: rotate(-45deg);
+transition: 0.4s ease;
+}
+#realisation .card-list .card-link:hover .card-button{
+color: #fff;
+background-color: var(--bgcolor);
+}
+#realisation .card-wrapper .swiper-pagination-bullet{
+height: 13px;
+width: 13px;
+opacity: 0.5;
+background: var(--hovercolor);
+}
+#realisation .card-wrapper .swiper-pagination-bullet-active{
+opacity: 1;
+}
+#realisation .card-wrapper .swiper-slide-button {
+color: var(--hovercolor);
+/* margin-top: -35px; */
+
+}
+/* ================================================= */
+
+@media screen and (max-width:768px){
+    header .headerBox .navbar{
+        display: none;
+    }
+    header{
+        padding: 0 20px;
+    }
+
+    .toogle_menu{
+        display: flex;
+        height: 40px;
+        width: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        cursor: pointer;
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+    }
+    .toogle_menu::before{
+        position: absolute;
+        content: "";
+        height: 3px;
+        width: 28px;
+        background-color: var(--princ);
+        border-radius: 6px;
+        box-shadow: 0 10px 0 #333;
+        transform:translateY(-10px) ;
+        transition: .5s;
+
+    }
+
+    .toogle_menu.active::before{
+        transform:translateY(0px) rotate(135deg) ;
+        box-shadow: 0 0 0   var(--princ);
+    }
+    .toogle_menu.active::after{
+        transform:translateY(0px) rotate(-135deg) ;
+    }
+    .toogle_menu::after{
+        position: absolute;
+        content: "";
+        height: 3px;
+        width: 28px;
+        background-color: var(--princ);
+        border-radius: 6px;
+        transform:translateY(10px) ;
+        transition: .5s;
+
+    }
+    header .headerBox .navbar.responsive{
+        display: flex;
+        position: absolute;
+        top: 70px;
+        right: 10px;
+        width: fit-content;
+        display: flex;
+        padding: 30px;
+        align-items:flex-start;
+        /* border-radius: 50px 0 0 40px; */
+        justify-content: center;
+        background-color: #eee;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        flex-direction: column;
+        transition: 0.5s;
+        z-index: 100;
+    }
+    header .navbar.responsive li{
+        margin: 15px 0px;
+    }
+    header .navbar.responsive li a{
+       
+        color: var(--princ);
+        font-size: 18px;
+    }
+    .boitesP .paragraphe{
+        font-size: 15px;
+    }
+    #realisation .card-wrapper{
+        margin: 20px;
+    }
+    
+    footer {
+        /* border-radius: 8px 8px 0 0; */
+    }
+    footer .comment{
+        transform: translateX(0);
+        background-color: #fff;
+        position: relative;
+        width: 100%;
+        padding: 20px;
+        border-radius: 0px;
+        z-index: 1;
+    }
+    footer .boites2{
+        padding-top: 20px;
+    }
+    .nav, footer .boites2,.boitesP,#SecParagraphe,body .h2, #realisation{
+
+        max-width: 90%;
+    }
+    footer .boites2 .reseau{
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+}

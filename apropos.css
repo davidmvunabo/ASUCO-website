@@ -1,0 +1,199 @@
+:root{
+    --bgcolor:#5ca543;
+    --hovercolor:#4bac31;
+    --princ:#3b533f;
+    --red:#bc382e;
+}
+body{
+    position: relative;
+}
+header{
+    top: 0;
+    background: var(--princ);
+}
+.about{
+    width: 80vw;
+    height: auto;
+    padding: 20px;
+    margin:  75px auto 0 auto;
+    background-color: #fff;
+    display: flex;
+    border-radius: 9px;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.about h2{
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--princ);
+    margin-bottom: 20px;
+}
+.about p{
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.about p span{
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--red);
+}
+.vision2{
+    width: 80vw;
+    height: auto;
+    padding: 20px;
+    margin:  20px auto 0 auto;
+    background-color: #fff;
+    display: flex;
+    border-radius: 9px;
+    gap: 20px;
+}
+.vision2 .left2, .vision2 .right2{
+    width:50%;
+    display: flex;
+    flex-direction: column;
+}
+.vision2 .left2 .element2, .vision2 .right2 .element2{
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    margin-bottom: 20px;
+}
+.vision2 .left2 .element2 i, .vision2 .right2 .element2 i{
+    font-size: 30px;
+    color: #bc382e;
+    border-radius: 50%;
+    background: #eee;
+    padding: 10px;
+    font-weight: bold;
+}
+.vision2 .left2 .element2 .box2, .vision2 .right2 .element2 .box2{
+    display: flex;
+    flex-direction: column;
+}
+.vision2 .left2 .element2 .box2 h2, .vision2 .right2 .element2 .box2 h2{
+    margin-bottom:10px ;
+    font-weight: bold;
+    font-size: 17px;
+    color: #333;
+}
+.vision2 .left2 .element2 .box2 p, .vision2 .right2 .element2 .box2 p{
+    margin-bottom:10px ;
+    
+    font-size: 17px;
+    color: #333;
+}
+.vision2 .left2 .element2 .box2 ul li, .vision2 .right2 .element2 .box2 ul li{
+    margin-bottom:10px ;
+    
+    font-size: 17px;
+    color: #333;
+    list-style: circle;
+}
+.Partenaire2{
+    width: 80vw;
+    height: auto;
+    padding: 20px;
+    margin:  20px auto 0 auto;
+    background-color: #fff;
+    overflow: hidden;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.Partenaire2 h2{
+    color: #4bac31;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.Partenaire2 .partimg{
+    display: flex;
+    gap: 20px;
+    padding-left: 100%;
+    animation: defilement 15s linear infinite;
+}
+.Partenaire2 .partimg img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+    border-radius: 25%;
+}
+@keyframes defilement {
+    0%{
+        transform: translate(0,0);
+    }
+    100%{
+        transform: translate(-200%,0);
+    }
+}
+@keyframes defilement1 {
+    0%{
+        transform: translate(0,0);
+    }
+    100%{
+        transform: translate(200%,0);
+    }
+}
+.equipes1{
+    width: 80vw;
+    height: auto;
+    padding: 20px;
+    margin:  20px auto 0 auto;
+    background-color: #fff;
+    overflow: hidden;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.equipes1 h2{
+    color: #3b533f;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.equipes1 .equipe2{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    padding-right: 100%;
+    /* animation: defilement1 10s linear infinite; */
+}
+.equipes1 .equipe2 .box1{
+    padding:20px ;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+}
+.equipes1 .equipe2 .box1 img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+}
+.equipes1 .equipe2 .box1 h2{
+    font-size: 17px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+.equipes1 .equipe2 .box1 p{
+    font-size: 15px;
+    color: #333;
+    margin-top: 6px;
+}
+.boites2{
+    margin-top: 200px;
+}
+@media (max-width:780px) {
+    .vision2{
+        flex-direction: column;
+    }
+    .vision2 .left2, .vision2 .right2{
+        width:100%;
+    }
+}
